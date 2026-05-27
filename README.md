@@ -14,7 +14,19 @@ To use the QR Code Generator, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/hamse47/QR-Code-generator.git
+   git clone https://github.com/hamse47/QR-code-Generator.git
+   cd QR-code-Generator
+   ```
+
+2. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the Application**:
+   ```bash
+   node qr-image.js
+   ```
 
 ## Here is a QR-code for this repo
 ![qr_code](https://github.com/hamse47/QR-code-Generator/assets/78507974/892e3b28-51ea-488d-ad5c-0c3d7be605f2)
