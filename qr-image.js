@@ -9,7 +9,7 @@ inquirer
     {
       name: "url", // Define the name of the input
       message: "Please enter a URL:", // Message displayed to the user
-      type: "string", // Type of input
+      type: "input", // Type of input (inquirer's free-text prompt type)
     },
   ])
   .then((answers) => {
