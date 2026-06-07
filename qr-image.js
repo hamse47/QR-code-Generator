@@ -25,7 +25,7 @@ inquirer
       // Handle file write operation
       if (err) {
         // Log any errors that occur during the file write operation
-        console.log("Error occurred:", err);
+        console.error("Error occurred:", err);
         return;
       }
       // Log a success message if the file is saved successfully
