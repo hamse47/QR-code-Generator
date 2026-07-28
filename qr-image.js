@@ -31,4 +31,13 @@ inquirer
       // Log a success message if the file is saved successfully
       console.log("The file has been saved");
     });
+  })
+  .catch((err) => {
+    // Ctrl+C at the prompt rejects with ExitPromptError — that is not a failure
+    if (err && err.name === "ExitPromptError") {
+      return;
+    }
+    // Anything else is a real problem worth reporting before exiting non-zero
+    console.error("Could not generate the QR code:", err);
+    process.exitCode = 1;
   });
