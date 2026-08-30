@@ -1,8 +1,8 @@
 {
-  "name": "2.2-native-modules",
+  "name": "qr-code-generator",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Command-line tool that turns a URL into a PNG QR code and logs the URL to a text file.",
+  "main": "qr-image.js",
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
