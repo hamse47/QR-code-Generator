@@ -18,7 +18,14 @@ inquirer
 
     // Generate a QR code from the URL
     var qr_png = qr.image(url, { type: "png" }); // Create a QR code image from the URL
-    qr_png.pipe(fs.createWriteStream("qr_code.png")); // Write the QR code image to a PNG file
+    var qr_file = fs.createWriteStream("qr_code.png"); // Destination for the QR code image
+
+    // Report write failures instead of crashing on an unhandled stream error
+    qr_file.on("error", (err) => {
+      console.log("Error occurred while saving qr_code.png:", err);
+    });
+
+    qr_png.pipe(qr_file); // Write the QR code image to a PNG file
 
     // Append the URL to a text file
     fs.writeFile("qr_codeURL.txt", url + "\n", { flag: "a" }, (err) => {
